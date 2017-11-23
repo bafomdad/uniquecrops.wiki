@@ -35,7 +35,7 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 ***
 
 ### Normie
-**Book Text: **Normalish crops. They can be grown like any other vanilla crops. Aside from being one of the ingredients used to craft this book, there is nothing special about them. Randomly drops vanilla crops when harvested.
+**Book Text: ** Normalish crops. They can be grown like any other vanilla crops. Aside from being one of the ingredients used to craft this book, there is nothing special about them. Randomly drops vanilla crops when harvested.
 ***
 ### Artisia
 **Book Text: **These plants are pretty crafty! They're the next step you need to get to in order to craft the other seeds. You'll need 9 of them in a 3x3 square, with the center one being grown last. After that, it is just a matter of dropping the desired ingredients on top of the center plant, upon which it will automatically try crafting the output once all 9 plants have the ingredients. The order you put the ingredients in doesn't matter.
