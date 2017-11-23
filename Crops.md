@@ -38,80 +38,80 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 **Book Text:** Normalish crops. They can be grown like any other vanilla crops. Aside from being one of the ingredients used to craft this book, there is nothing special about them. Randomly drops vanilla crops when harvested.
 ***
 ### Artisia
-**Book Text: **These plants are pretty crafty! They're the next step you need to get to in order to craft the other seeds. You'll need 9 of them in a 3x3 square, with the center one being grown last. After that, it is just a matter of dropping the desired ingredients on top of the center plant, upon which it will automatically try crafting the output once all 9 plants have the ingredients. The order you put the ingredients in doesn't matter.
+**Book Text:** These plants are pretty crafty! They're the next step you need to get to in order to craft the other seeds. You'll need 9 of them in a 3x3 square, with the center one being grown last. After that, it is just a matter of dropping the desired ingredients on top of the center plant, upon which it will automatically try crafting the output once all 9 plants have the ingredients. The order you put the ingredients in doesn't matter.
 ***
 ### Precision
-**Book Text: **These bright sparkers are quite precise! So precise, that there is only a small window where they can be successfully harvested to drop anything useful. Take cues from the growth visuals.
+**Book Text:** These bright sparkers are quite precise! So precise, that there is only a small window where they can be successfully harvested to drop anything useful. Take cues from the growth visuals.
 ***
 ### Scientia / Knowledge
-**Book Text: **Their thirst for knowledge knows no bounds, these crops will search for nearby bookshelves around them in a small radius, then look into any chest inventory above them for written books to eat letters from. It's good to note that they don't seem to like book copies, and won't eat from the same book twice.
+**Book Text:** Their thirst for knowledge knows no bounds, these crops will search for nearby bookshelves around them in a small radius, then look into any chest inventory above them for written books to eat letters from. It's good to note that they don't seem to like book copies, and won't eat from the same book twice.
 ***
 ### Dirigible Plums
-**Book Text: **These dirigible plums seems to be filled with helium, that would explain why some fully grown plums keep flying away! Best to pick up the plums when they drop as soon as possible.
+**Book Text:** These dirigible plums seems to be filled with helium, that would explain why some fully grown plums keep flying away! Best to pick up the plums when they drop as soon as possible.
 ***
 ### Millennium
-**Book Text: **This crop takes a very long time to grow; quite literally a millennia! I'm not even sure what they'll drop. Growth accelerators from other mods are a must.
+**Book Text:** This crop takes a very long time to grow; quite literally a millennia! I'm not even sure what they'll drop. Growth accelerators from other mods are a must.
 ***
 ### Enderlily
-**Book Text: **These ender lilies just love to have nearby empty farmland to teleport to. Sometimes they'll even swap places with other kinds of crops. Not crops of the same type as them, though...
+**Book Text:** These ender lilies just love to have nearby empty farmland to teleport to. Sometimes they'll even swap places with other kinds of crops. Not crops of the same type as them, though...
 ***
 ### Goldenrods / Collis
-**Book Text: **These crops likes being planted in high places, usually on mountains. Also, the higher up they're planted, the faster they can grow when receiving growth ticks.
+**Book Text:** These crops likes being planted in high places, usually on mountains. Also, the higher up they're planted, the faster they can grow when receiving growth ticks.
 ***
 ### Invisibilia
-**Book Text: **Once planted, these sneaky crops will be completely invisible to anyone that doesn't happen to be wearing a certain kind of eyewear. They can be harvested normally once you can see them.
+**Book Text:** Once planted, these sneaky crops will be completely invisible to anyone that doesn't happen to be wearing a certain kind of eyewear. They can be harvested normally once you can see them.
 ***
 ### Mary Jane
-**Book Text: **Blazing plants! These prefer the hellish environment of the Nether. Not much to say about their looks other than that they can emit a small amount of light. Once fully grown, these crops will only be successfully harvested when the harvester is on fire, else the plants themselves burst into flames and leave nothing behind.
+**Book Text:** Blazing plants! These prefer the hellish environment of the Nether. Not much to say about their looks other than that they can emit a small amount of light. Once fully grown, these crops will only be successfully harvested when the harvester is on fire, else the plants themselves burst into flames and leave nothing behind.
 ***
 ### Weeping Bells
-**Book Text: **They're quite shy, but quite in need of your attentions. Weeping bells will only grow when you're looking directly at them. Once fully grown, do not take your eyes off of them, lest you face their wrath from your attentions being divided elsewhere.
+**Book Text:** They're quite shy, but quite in need of your attentions. Weeping bells will only grow when you're looking directly at them. Once fully grown, do not take your eyes off of them, lest you face their wrath from your attentions being divided elsewhere.
 ***
 ### Musica
-**Book Text: **These crops will grow by dancing to the beat, note block songs, specifically. What kind of songs they'll like is completely up to you. Drops a random music disc.
+**Book Text:** These crops will grow by dancing to the beat, note block songs, specifically. What kind of songs they'll like is completely up to you. Drops a random music disc.
 ***
 ### Cinderbella
-**Book Text: **Based on the old folktale, these crops are quite magical: They must be planted between midnight and dawn, while surrounded on all 4 sides by pumpkins. If it is not planted in this fashion or harvested before midnight, it withers away.
+**Book Text:** Based on the old folktale, these crops are quite magical: They must be planted between midnight and dawn, while surrounded on all 4 sides by pumpkins. If it is not planted in this fashion or harvested before midnight, it withers away.
 ***
 ### Merlinia
-**Book Text: **Like the classic book written by T.H. White, this crop appears to move backwards through time, starting at appearing fully planted, and working backwards to the youngest stage. This only happens when they're given a special kind of bonemeal.
+**Book Text:** Like the classic book written by T.H. White, this crop appears to move backwards through time, starting at appearing fully planted, and working backwards to the youngest stage. This only happens when they're given a special kind of bonemeal.
 ***
 ### EULA
-**Book Text: **They are quite possibly the most legal crops you can get. Of course, once you get past all the legal mumbo jumbo when planting every single one of them, that is.
+**Book Text:** They are quite possibly the most legal crops you can get. Of course, once you get past all the legal mumbo jumbo when planting every single one of them, that is.
 ***
 ### Cobblonia
-**Book Text: **Hardy plants! They may look a little rocky, but they can prove to be quite useful in some circumstances. Once fully grown, you may have water on one side of the soil it is on and lava on the opposite side for free cobble being given out at random.
+**Book Text:** Hardy plants! They may look a little rocky, but they can prove to be quite useful in some circumstances. Once fully grown, you may have water on one side of the soil it is on and lava on the opposite side for free cobble being given out at random.
 ***
 ### Dyeius
-**Book Text: **Dye plants! Instead of planting the respective dye plants and harvesting said plant for dyes, it is all condensed in one crop, its appearance and respective drops depending on the time of day or night.
+**Book Text:** Dye plants! Instead of planting the respective dye plants and harvesting said plant for dyes, it is all condensed in one crop, its appearance and respective drops depending on the time of day or night.
 ***
 ### Abstract
-**Book Text: **I must admit, I cheated a little in order to snag a picture of one actually planted. These crops, being just an abstract concept, will not materialize into the world as a form of "crops", instead taking its concept of growth from the planter as the planter plays throughout their time on the world.
+**Book Text:** I must admit, I cheated a little in order to snag a picture of one actually planted. These crops, being just an abstract concept, will not materialize into the world as a form of "crops", instead taking its concept of growth from the planter as the planter plays throughout their time on the world.
 ***
 ### Wafflonia
-**Book Text: **These crops like to grow together with other crops of their type, in groups of even numbers. Any crop with an odd-numbered of friends, including themselves, will fail to grow. Harvesting them will yield waffles, part of a delicious breakfast diet.
+**Book Text:** These crops like to grow together with other crops of their type, in groups of even numbers. Any crop with an odd-numbered of friends, including themselves, will fail to grow. Harvesting them will yield waffles, part of a delicious breakfast diet.
 ***
 ### Devil's Snare
-**Book Text: **Thorny plants that grows well in darkness, they will shrink away from bright light sources. Additionally, they will try to spread to adjacent dirt/farmland once fully grown. Fully matured crops will snare and slow down any players that walk through them.
+**Book Text:** Thorny plants that grows well in darkness, they will shrink away from bright light sources. Additionally, they will try to spread to adjacent dirt/farmland once fully grown. Fully matured crops will snare and slow down any players that walk through them.
 ***
 ### Pixelsius
-**Book Text: **Pixelly, pixelly pixel plants. Starting from the default 16x16 textures, these crops will gradually get more and more high definition as they grow.
+**Book Text:** Pixelly, pixelly pixel plants. Starting from the default 16x16 textures, these crops will gradually get more and more high definition as they grow.
 ***
 ### Petramia
-**Book Text: **Very bedrocky crops, these can only be planted and grown at below 10y. Once fully grown, they will gradually transform all bedrock around and below them into Dark Blocks, which can be picked up by shift-rightclicking them with a Ender Snooker. If mobGriefing gamemode is off, then the crops will instead yield the Dark blocks when rightclicked. The dark blocks have potential use for recipes, and are also very good witherproof blocks.
+**Book Text:** Very bedrocky crops, these can only be planted and grown at below 10y. Once fully grown, they will gradually transform all bedrock around and below them into Dark Blocks, which can be picked up by shift-rightclicking them with a Ender Snooker. If mobGriefing gamemode is off, then the crops will instead yield the Dark blocks when rightclicked. The dark blocks have potential use for recipes, and are also very good witherproof blocks.
 ***
 ### Malleatoris
-**Book Text: **Crafted using anvils as part of the seed recipe, these are the renewable versions of anvils. To grow, they must have items with durability nearby. The higher the durability of these items, the better the chance they'll advance a stage. This process will consume 10%% of that item's durability. Once fully grown, right clicking it with any repairable item will restore 50%% of that item's max durability.
+**Book Text:** Crafted using anvils as part of the seed recipe, these are the renewable versions of anvils. To grow, they must have items with durability nearby. The higher the durability of these items, the better the chance they'll advance a stage. This process will consume 10%% of that item's durability. Once fully grown, right clicking it with any repairable item will restore 50%% of that item's max durability.
 ***
 ### Imperia
-**Book Text: **These imperius crops are known for their strong anti mob spawning policies. Growing them up requires killing the random mobs they spawn, though. Once fully grown, they will prevent mobs from spawning in a 3x3 chunk area around them.
+**Book Text:** These imperius crops are known for their strong anti mob spawning policies. Growing them up requires killing the random mobs they spawn, though. Once fully grown, they will prevent mobs from spawning in a 3x3 chunk area around them.
 ***
 ### Lacusia
-**Book Text: **Lacusia crops will transport items from a to b, only along a very flat surface. When a crop next to an inventory is given a redstone signal, it will extract any items from that inventory if available, then transport it along until it finds an available inventory to insert into. When it reaches a junction, it will loop through the directions (S-W-N-E) for the first valid crop/inventory to insert into first. If the junction is given a redstone signal, it will reverse the direction to search in.
+**Book Text:** Lacusia crops will transport items from a to b, only along a very flat surface. When a crop next to an inventory is given a redstone signal, it will extract any items from that inventory if available, then transport it along until it finds an available inventory to insert into. When it reaches a junction, it will loop through the directions (S-W-N-E) for the first valid crop/inventory to insert into first. If the junction is given a redstone signal, it will reverse the direction to search in.
 ***
 ### Hexis
-**Book Text: **Experience crops are fairly straightforward; they will not grow at all unless given experience orbs. Once grown, glass bottles can be used to collect the experience with a right-click. By doing this, there is a 50/50 chance the crop's growth will be reset.
+**Book Text:** Experience crops are fairly straightforward; they will not grow at all unless given experience orbs. Once grown, glass bottles can be used to collect the experience with a right-click. By doing this, there is a 50/50 chance the crop's growth will be reset.
 ***
 ### Feroxia
-**Book Text: **Much like breaking in wild horses, these savage plants all have different ways of being grown. Once planted or harvested manually, this book will keep a record of their current demands for each stage of crop growth on the next page. These crops seem to be locked to the players who planted them, so one may have to be ingame in order for them to grow. Additionally, the steps will be different once a fully grown crop is harvested.
+**Book Text:** Much like breaking in wild horses, these savage plants all have different ways of being grown. Once planted or harvested manually, this book will keep a record of their current demands for each stage of crop growth on the next page. These crops seem to be locked to the players who planted them, so one may have to be ingame in order for them to grow. Additionally, the steps will be different once a fully grown crop is harvested.
 ***
