@@ -114,4 +114,7 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 ***
 ### Feroxia
 **Book Text:** Much like breaking in wild horses, these savage plants all have different ways of being grown. Once planted or harvested manually, this book will keep a record of their current demands for each stage of crop growth on the next page. These crops seem to be locked to the players who planted them, so one may have to be ingame in order for them to grow. Additionally, the steps will be different once a fully grown crop is harvested.
+
+<img src="https://i.imgur.com/3GzjLhH.png"/>
+One such example of randomized conditions for growing this crop.
 ***
