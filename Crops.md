@@ -45,6 +45,9 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 ***
 ### Scientia / Knowledge
 **Book Text:** Their thirst for knowledge knows no bounds, these crops will search for nearby bookshelves around them in a small radius, then look into any chest inventory above them for written books to eat letters from. It's good to note that they don't seem to like book copies, and won't eat from the same book twice.
+
+**Tips:** By using Bibliocraft's printing press, one can easily produce a number of books valid for helping the crop grow.
+
 ***
 ### Dirigible Plums
 **Book Text:** These dirigible plums seems to be filled with helium, that would explain why some fully grown plums keep flying away! Best to pick up the plums when they drop as soon as possible.
@@ -54,15 +57,24 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 ***
 ### Enderlily
 **Book Text:** These ender lilies just love to have nearby empty farmland to teleport to. Sometimes they'll even swap places with other kinds of crops. Not crops of the same type as them, though...
+
+**Tips:** If you throw a ender pearl near one of the fully grown Enderlilies, it will drop the enderpearl you threw, with a chance of dropping a second one, and resetting that crop's growth to the start.
+
 ***
 ### Goldenrods / Collis
 **Book Text:** These crops likes being planted in high places, usually on mountains. Also, the higher up they're planted, the faster they can grow when receiving growth ticks.
 ***
 ### Invisibilia
 **Book Text:** Once planted, these sneaky crops will be completely invisible to anyone that doesn't happen to be wearing a certain kind of eyewear. They can be harvested normally once you can see them.
+
+**Tips:** Wearing 3D glasses will make them visible (and harvestable) to you. Being in creative mode also achieves the same effect.
+
 ***
 ### Mary Jane
 **Book Text:** Blazing plants! These prefer the hellish environment of the Nether. Not much to say about their looks other than that they can emit a small amount of light. Once fully grown, these crops will only be successfully harvested when the harvester is on fire, else the plants themselves burst into flames and leave nothing behind.
+
+**Tips:** It may be difficult to truly set yourself "on fire" to satisfy the crop's conditions, so once you have at least 4 cinderleaves, you can craft a Lava Lily, which will immediately set one on fire when they are not wearing any footgear.
+
 ***
 ### Weeping Bells
 **Book Text:** They're quite shy, but quite in need of your attentions. Weeping bells will only grow when you're looking directly at them. Once fully grown, do not take your eyes off of them, lest you face their wrath from your attentions being divided elsewhere.
@@ -75,6 +87,9 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 ***
 ### Merlinia
 **Book Text:** Like the classic book written by T.H. White, this crop appears to move backwards through time, starting at appearing fully planted, and working backwards to the youngest stage. This only happens when they're given a special kind of bonemeal.
+
+**Tips:** Feeding the crop time meal will make it successfully grow.
+
 ***
 ### EULA
 **Book Text:** They are quite possibly the most legal crops you can get. Of course, once you get past all the legal mumbo jumbo when planting every single one of them, that is.
@@ -84,6 +99,9 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 ***
 ### Dyeius
 **Book Text:** Dye plants! Instead of planting the respective dye plants and harvesting said plant for dyes, it is all condensed in one crop, its appearance and respective drops depending on the time of day or night.
+
+**Tips:** Once a week, these crops will perform a "freaky Friday flip", reversing the order the dyes are dropped in, E.G: White Dyeius will drop black dye instead of white, Orange will drop red, and so on. The day this happens on is, of course, Friday.
+
 ***
 ### Abstract
 **Book Text:** I must admit, I cheated a little in order to snag a picture of one actually planted. These crops, being just an abstract concept, will not materialize into the world as a form of "crops", instead taking its concept of growth from the planter as the planter plays throughout their time on the world.
@@ -93,6 +111,9 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 ***
 ### Devil's Snare
 **Book Text:** Thorny plants that grows well in darkness, they will shrink away from bright light sources. Additionally, they will try to spread to adjacent dirt/farmland once fully grown. Fully matured crops will snare and slow down any players that walk through them.
+
+**Tips:** Walking through them as players will make one unable to jump. Wearing glass slippers will grant immunity to the effects of the Devil's Snare.
+
 ***
 ### Pixelsius
 **Book Text:** Pixelly, pixelly pixel plants. Starting from the default 16x16 textures, these crops will gradually get more and more high definition as they grow.
@@ -117,4 +138,5 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 
 <img src="https://i.imgur.com/3GzjLhH.png"/>
 One such example of randomized conditions for growing this crop.
-***
+
+**Tips:** If your Feroxia crop demands lily pads around it, but it has to be grown in the nether, you can use the Lava lilies from this mod. They can be placed on lava around the crop to satisfy the conditions.
