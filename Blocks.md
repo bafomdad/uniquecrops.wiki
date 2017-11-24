@@ -16,6 +16,7 @@ The ancient blocks are variants of existing vanilla blocks, but with the old tex
 ### Hourglass of Nostalgia
 
 If this block is left on the ground as an item (they don't despawn) or placed and powered with a redstone signal, they will then slowly transform the blocks around them to their ancient block variants. See above list for what you can possibly transform.
+***
 
 ### Totem of Sneaky Mobs
 
