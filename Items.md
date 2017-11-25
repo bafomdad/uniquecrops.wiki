@@ -2,6 +2,8 @@
 
 Essentially the bulk of items that appear in the mod, other than the Emblems, which has a separate entry.
 ***
+## Generic
+***
 
 ### Guide to Unique Crops
 
@@ -69,7 +71,7 @@ A throwable item that temporarily applies the glowing potion effect to all mobs 
 
 ### Millennium Eye
 
-Dropped from Millennium crops.
+Dropped from Millennium crops. Can be used to craft either the Totem of Sneaky Mobs or the Egg Upgrade.
 
 ### Upgrade Book
 
@@ -79,3 +81,42 @@ This book can be combined with other tools and gear in an anvil to refine them, 
 * All precision tools
 * Comfy Poncho
 * 3D Glasses
+
+### Egg Upgrade
+
+Crafted from a Millennium Eye, you can rightclick a adult chicken with it to give them a "egg upgrade", consuming the item. Chickens upgraded this way will lay eggs much faster. Killing a upgraded chicken will drop the Egg Upgrade.
+
+### Easy Badge
+
+Crafted from some Millennium eyes, by just having this badge in your inventory, it will make some vanilla mobs easier. Creepers will take longer to explode, skeletons will shoot at the same speed no matter the distance, and zombies will not summon other zombies when damaged.
+
+### Dog Residue
+
+I simply have no idea what this does. There are also no way to obtain this, no how. Nope. Nothing.
+
+### Abstract Residue
+
+"Dropped" from Abstract crops. Used to craft either Diet Pills or more Abstract seeds.
+
+### Legal Stuff
+
+Dropped from EULA crops. Used to craft EULA books.
+
+### EULA Book
+
+A heavy book full of legal mumbo-jumbo. Can also double as a throwable item which, if it hits another player, will force-open the GUI full of legal stuff on them.
+
+### Pixel Debris
+
+Dropped from Pixelsius crops. Used to craft Pixel Glasses
+
+### Blue Dye
+
+Replacement for Lapis Lazuli. Dropped by Dyeius crops while it is blue.
+
+### Escape Rope
+
+Craftable from Endertwine and Invisibilia twine. This consumable item will teleport the player to the highest available block at their location. Good for caves and dungeons.
+***
+## Food
+***
