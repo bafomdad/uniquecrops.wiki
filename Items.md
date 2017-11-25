@@ -1,9 +1,8 @@
 # Items
 
 Essentially the bulk of items that appear in the mod, other than the Emblems, which has a separate entry.
-***
-## Generic
-***
+
+## Generic:
 
 ### Guide to Unique Crops
 
@@ -117,6 +116,73 @@ Replacement for Lapis Lazuli. Dropped by Dyeius crops while it is blue.
 ### Escape Rope
 
 Craftable from Endertwine and Invisibilia twine. This consumable item will teleport the player to the highest available block at their location. Good for caves and dungeons.
-***
-## Food
-***
+
+
+## Food:
+
+### Large Plum
+
+Craftable from drops obtained from Dirigible Plums. Consuming one will give the player the Levitation potion effect for two seconds, or enough time to consume the next Large Plum to continue levitating higher until the player runs out of food, plummeting to their deaths.
+
+### Chicken Teriyaki Bowl
+
+Supposedly a way to obtain these delicious meals exist.
+
+### Heart of Steve
+
+Seems like this heart can only be obtained by sacrificing oneself for...something.
+
+### Golden Bread
+
+Consuming this bread restores about the same saturation and hunger as regular bread, but applies the Luck potion effect to players for a time.
+
+### Diet Pills
+
+Consuming this "food" restores nothing in hunger and saturation. In fact, it seems to make one even _more_ hungry.
+
+### Waffle
+
+Dropped from Wafflonia crops. Fairly sure this is a part of anyone's balanced breakfast diets.
+
+
+## Tools and Gears:
+
+### Precision tools (and Sword)
+
+Ultimately the real yield from the Precision crops, they are essentially diamond-tier tools. They will automatically have Silk Touch on them once crafted, with the sword getting a Looting I enchant.
+
+**Upgrades:**
+* +10 Precision Axe: This will apply beheading capabilities to the Axe.
+* +10 Precision Pickaxe: Will let one be able to pick up silverfish blocks and mob spawners.
+* +10 Precision Shovel: Will apply anti-gravity effects to all sand and gravel near to the digger, causing them to not fall at all.
+* +10 Precision Sword: Will ignore mercy invincibility of any mob that it is hit with.
+
+### 3D Glasses
+
+Craftable headgear that are important for being able to see planted Invisibilia crops.
+
+**Upgrades:**
+* +10 3D Glasses: Night vision in low light.
+
+### Comfy Poncho
+
+Ponchos that don't have much in the way of durability or protection, but are light enough to allow one to fall at the same speed as chickens and therefore glide.
+
+**Upgrades:**
+* +10 Comfy Poncho: Will make most mobs ignore the wearer.
+
+### Glass Slippers
+
+Wearing these grants immunity to damage sitting on top of cactus, and the effects of the Devil's Snare. Aside from that, not much use is seen in them. Hey, that reminds me of that Cinder-something in that disney movie!
+
+### Pixel Glasses
+
+By wearing these, you can toggle into the pixels shader vision and back to normal. V for default toggle.
+
+### Ender Snooker
+
+Craftable from ender twine and pearls, this is a tool you can use to swap positions between yourself and another mob you're looking at. 
+
+### Hand Mirror
+
+By keeping one in your offhand, you will be able to automatically deflect the guardian's lasers back at them.
