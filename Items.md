@@ -186,3 +186,11 @@ Craftable from ender twine and pearls, this is a tool you can use to swap positi
 ### Hand Mirror
 
 By keeping one in your offhand, you will be able to automatically deflect the guardian's lasers back at them.
+
+### Bat Staff
+
+A nuisance removal tool that removes any bats in a large radius around you. This has the effect of not making them drop anything on removal, so this is only very useful if you believe bats do not drop anything useful.
+
+### Cactus Armor
+
+A full armor set made by crafting cactus with iron armor. When hit by entities while wearing the full set, it will deal the same amount of damage to them that they dealt, in the form of cactus damage.
