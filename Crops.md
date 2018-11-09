@@ -31,6 +31,11 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 * [Imperia](https://github.com/bafomdad/uniquecrops/wiki/Crops#imperia)
 * [Lacusia](https://github.com/bafomdad/uniquecrops/wiki/Crops#lacusia)
 * [Hexis](https://github.com/bafomdad/uniquecrops/wiki/Crops#hexis)
+* [Industria](https://github.com/bafomdad/uniquecrops/wiki/Crops#industria)
+* [Fossura](https://github.com/bafomdad/uniquecrops/wiki/Crops#fossura)
+* [Donut Steel](https://github.com/bafomdad/uniquecrops/wiki/Crops#donut-steel)
+* [Instabilis](https://github.com/bafomdad/uniquecrops/wiki/Crops#instabilis)
+* [Succo](https://github.com/bafomdad/uniquecrops/wiki/Crops#succo)
 * [Feroxia](https://github.com/bafomdad/uniquecrops/wiki/Crops#feroxia)
 ***
 
