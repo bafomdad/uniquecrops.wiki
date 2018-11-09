@@ -133,6 +133,21 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 ### Hexis
 **Book Text:** Experience crops are fairly straightforward; they will not grow at all unless given experience orbs. Once grown, glass bottles can be used to collect the experience with a right-click. By doing this, there is a 50/50 chance the crop's growth will be reset.
 ***
+### Industria
+**Book Text:** Their photosynthetic process allows them to store up the sun's energy as actual stored energy. A harvest of a fully grown crop will yield beans more powerful than potatoes.
+***
+### Fossura
+**Book Text:** This crop is so hardy, it hardly grows at all. One must mine this hard crop a few times to get it to grow. Once it is grown, it will start to mine out the chunk it is in, starting at the level it is planted on. If there is no chest above it to collect the mined blocks, it will spawn one of the blocks above it and wait until it is air. This quarry crop requires wheat crops to be planted around it, so it can then steal their attempts to grow in order to do its mining.
+***
+### Donut Steel
+**Book Text:** An original crop, licensed and copyrighted by EULA crop. Original content, donut steel. May pop out of the ground and try to kill you if you harvest it. A method exists where all damage you take from trying to hit them can be redirected may exist, somewhere.
+***
+### Instabilis
+**Book Text:** The metastable crops exist in a state where delicate harvesting is needed to handle them. Bring shears, lest you yield nothing when the whole crops break. They need to be surrounded by each other in order to grow.
+***
+### Succo
+**Book Text:** These crops suck, but that doesn't mean they are useless. By setting up a mirror that faces a farmland plot, one can plant/harvest vampire crops by clicking on the mirror. They will only reveal themselves through the mirror's reflection, and will only grow during a new moon.
+***
 ### Feroxia
 **Book Text:** Much like breaking in wild horses, these savage plants all have different ways of being grown. Once planted or harvested manually, this book will keep a record of their current demands for each stage of crop growth on the next page. These crops seem to be locked to the players who planted them, so one may have to be ingame in order for them to grow. Additionally, the steps will be different once a fully grown crop is harvested.
 
