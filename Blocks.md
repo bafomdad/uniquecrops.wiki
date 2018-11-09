@@ -46,3 +46,11 @@ When placed, one may click it to set the dial to the current time of day it was 
 ### Abstract Barrel
 
 Abstract barrels are simply chests with 100 slots to store items in. However, the caveat is you only see 4 slots to store items in at any time, and those 4 slots are randomized to any slot within its storage. So the item you stored in it may not appear again the next time you open up the storage GUI, but it is still in there. Breaking an abstract barrel will make it drop all of its contents, and hoppers/other things do a marvelous job of getting past the weird gimmick of it's GUI.
+
+### Mirror
+
+A curious mirror. One that shows the world and everything in it, except the player. Perhaps this mirror can be used to reveal the true appearance of a certain vampiric crop?
+
+### Goblet
+
+Every dabbling vampire needs a goblet to drink their blood from, and this goblet is no different. Either clicking or throwing a (tagged) Vampiric Ointment at the cup will fill it up with blood.
