@@ -194,3 +194,15 @@ A nuisance removal tool that removes any bats in a large radius around you. This
 ### Cactus Armor
 
 A full armor set made by crafting cactus with iron armor. When hit by entities while wearing the full set, it will deal the same amount of damage to them that they dealt, in the form of cactus damage.
+
+### Detcord
+
+Redstone-like dusts that when placed, will explode when a redstone signal is applied. Nearby detcord will also explode if the explosion reaches them.
+
+### Battery Bean
+
+A drop from the Industria crops, they are rechargeable beans that serves a function as a power providing battery.
+
+### Thunder Pants
+
+A pair of thundering pants. If one shuffles around on carpet while wearing them, they will slowly build up static electricity that will discharge if they get hit by melee damage.
