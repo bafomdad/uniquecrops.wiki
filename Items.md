@@ -117,6 +117,21 @@ Replacement for Lapis Lazuli. Dropped by Dyeius crops while it is blue.
 
 Craftable from Endertwine and Invisibilia twine. This consumable item will teleport the player to the highest available block at their location. Good for caves and dungeons.
 
+### Detcord
+
+Redstone-like dusts that when placed, will explode when a redstone signal is applied. Nearby detcord will also explode if the explosion reaches them.
+
+### Battery Bean
+
+A drop from the Industria crops, they are rechargeable beans that serves a function as a power providing battery.
+
+### Steel Donut
+
+A drop from the Donut Steel crop. They have more use planned, but for now they function as an alternative for steel ingots.
+
+### Vampiric Ointment
+
+A drop from the Succo crops. Rightclicking any non-player and non-boss mob with it will bind them to it. The bound item can then be added to a goblet, so that any damage you take (as long as both the mob and the goblet are loaded into the world), the damage will be redirected to that mob. The goblet will empty itself when the mob dies, or the block is broken.
 
 ## Food:
 
@@ -194,14 +209,6 @@ A nuisance removal tool that removes any bats in a large radius around you. This
 ### Cactus Armor
 
 A full armor set made by crafting cactus with iron armor. When hit by entities while wearing the full set, it will deal the same amount of damage to them that they dealt, in the form of cactus damage.
-
-### Detcord
-
-Redstone-like dusts that when placed, will explode when a redstone signal is applied. Nearby detcord will also explode if the explosion reaches them.
-
-### Battery Bean
-
-A drop from the Industria crops, they are rechargeable beans that serves a function as a power providing battery.
 
 ### Thunder Pants
 
