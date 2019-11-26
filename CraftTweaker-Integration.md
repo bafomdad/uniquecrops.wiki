@@ -1,9 +1,54 @@
 # CraftTweaker Support
 
-Recently (as of version 0.1.52 on Minecraft 1.12.2), the mod now has crafttweaker support for its seed crafting recipes. See [Artisia](https://github.com/bafomdad/uniquecrops/wiki/Crops#artisia) link for some info on what that involves.
+Example script overview file: [LINK](https://gist.github.com/bafomdad/ac25408a6ab121b5782c9a8babe2df0f)
 
-Example script file: [LINK](https://gist.github.com/bafomdad/ac25408a6ab121b5782c9a8babe2df0f)
+## Seed Crafting Recipe
 
-In that link, what the first recipe script does is add a new entry to the seed crafting recipe, so one can craft using Artisia crops. For instance, here it will add a way to craft Stone using Gravel, Sand and any type of Logs (Oredictionary support is included). The center parameter means one type of ingredient will be added to the center, and the edges and corner recipes means that four of one kind of ingredient will be added to the corners and edges, respectively.
+Introduced in version 0.1.52 on Minecraft 1.12.2
 
-The second recipe script will simply just remove any currently existing seed crafting recipes. In this instance, it will make crafting the Collis seeds impossible here.
+See [Artisia](https://github.com/bafomdad/uniquecrops/wiki/Crops#artisia) link for some info on what that involves.
+
+Syntax to add a recipe:
+`mods.uniquecrops.SeedCrafting.addRecipe(IItemStack output, IIngredient center, IIngredient corner, IIngredient edge);`
+
+Example script:
+`mods.uniquecrops.SeedCrafting.addRecipe(<minecraft:stone>, <minecraft:gravel>, <minecraft:sand>, <ore:logWood>);`
+
+With this recipe here it will add a way to craft Stone using Gravel, Sand and any type of Logs (Oredictionary support is included). The center parameter means one type of ingredient will be added to the center, and the edges and corner recipes means that four of one kind of ingredient will be added to the corners and edges, respectively.
+
+Syntax to remove a recipe:
+`mods.uniquecrops.SeedCrafting.removeRecipe(IItemStack output);`
+
+Example script:
+`mods.uniquecrops.SeedCrafting.removeRecipe(<uniquecrops:seedcollis>);`
+
+The recipe removal script will simply just remove any currently existing seed crafting recipes. In this instance, it will make crafting the Collis seeds impossible to craft with the artisia plants.
+
+
+## Hourglass Conversion Recipe
+
+Introduced in version 0.1.93 on Minecraft 1.12.2
+
+This recipe script adds more blocks for the [Hourglass of Nostalgia](https://github.com/bafomdad/uniquecrops/wiki/Blocks#hourglass-of-nostalgia) to convert or change to a different block.
+
+Syntax to add a recipe:
+`mods.uniquecrops.HourglassConversion.addRecipe(IBlock output, IBlock input);`
+
+Example script:
+`mods.uniquecrops.HourglassConversion.addRecipe(<uniquecrops:ruinedbricks>, <minecraft:stonebrick>);`
+
+This recipe will convert any nearby stone bricks into the mod's own ruined bricks variant.
+
+## Cobblonia Drops Recipe
+
+Introduced in version 0.1.93 on Minecraft 1.12.2
+
+This recipe script will make the [Cobblonia](https://github.com/bafomdad/uniquecrops/wiki/Crops#cobblonia) crops have a chance of dropping something other than cobble.
+
+Syntax to add a drop:
+`mods.uniquecrops.CobbloniaDrops.addDrops(IItemStack drop, double weight);`
+
+Example script:
+`mods.uniquecrops.CobbloniaDrops.addDrops(<minecraft:diamond>, 10.0);`
+
+Adding this example recipe will give the crop a chance of dropping diamond instead of cobble. At its current weight in the loot table, that is a 10% chance.
