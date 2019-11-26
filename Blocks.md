@@ -33,6 +33,16 @@ Placeable on lava instead of water, these lava lilies are a good way to burn one
 Placeable on water like normal lily pads, any items dropped on top of one of them will never despawn.
 ***
 
+### Jungle Lily
+
+Safe, slimy lily pads that negates any fall damage upon landing on them.
+***
+
+### Ender Lily
+
+Placing two of these lily pads directly above or below each other (with a 12 block range) will teleport the player up to the next ender lily if jumping, or down to the next ender lily if crouching for a moment.
+***
+
 ### Dark Block
 
 Wither-proof blocks that are also used as a crafting ingredient for Emblems. They are otherwise unbreakable once placed, the only way to pick them up again is to shift-click one with a Ender Snooker.
@@ -46,11 +56,36 @@ When placed, one may click it to set the dial to the current time of day it was 
 ### Abstract Barrel
 
 Abstract barrels are simply chests with 100 slots to store items in. However, the caveat is you only see 4 slots to store items in at any time, and those 4 slots are randomized to any slot within its storage. So the item you stored in it may not appear again the next time you open up the storage GUI, but it is still in there. Breaking an abstract barrel will make it drop all of its contents, and hoppers/other things do a marvelous job of getting past the weird gimmick of it's GUI.
-
+***
 ### Mirror
 
 A curious mirror. One that shows the world and everything in it, except the player. Perhaps this mirror can be used to reveal the true appearance of a certain vampiric crop?
-
+***
 ### Goblet
 
 Every dabbling vampire needs a goblet to drink their blood from, and this goblet is no different. Either clicking or throwing a (tagged) Vampiric Ointment at the cup will fill it up with blood.
+***
+
+### Dried Thatch
+
+Cosmetic, dried out version of Minecraft's hay blocks.
+***
+
+### Normie Crate
+
+A way to store up all these excess Normie Seeds.
+***
+
+### Bucket on a Rope
+
+This crude block adds a way for one to simply retrieve whatever fluid that the block has a clear line of sight of directly below it by rightclicking on it with a bucket.
+***
+
+### Harvest Trap
+
+This block will occasionally try to trap a wandering spirit within it. If unsuccessful, it will randomly tick all ungrown crops around it. If successful, it will emit orange particles for a short period of time. In this period of time, you can right click it to fully trap the spirit for a longer while, in which case it will grow the crops around it speedily.
+***
+
+### Sun Block
+
+A block that emits a beam of light upon being powered by redstone. Some certain unique crops, when planted directly adjacent to this block, can ignore its own growth restrictions and grow like any other normal crops.
