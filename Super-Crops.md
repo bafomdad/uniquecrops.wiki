@@ -9,7 +9,7 @@ To assemble one, place the blocks in the world as pointed out by the recipe layo
 
 A furnace-like plant that will heat up the air around it, not enough to harm players, but enough to cook nearby dropped items. Items dropped near to it that can be smelted in a regular vanilla furnace will begin to cook, as indicated by the progress percentage above them. Items cooked to 100% will turn into their cooked variants, while uncookable items will turn into Useless Lumps. Recipes for the custom cookable items can be found via JEI
 
-One can add extra cooking recipes for them here: (LINK)[https://github.com/bafomdad/uniquecrops/wiki/CraftTweaker-Integration/_edit#mass-heater-recipe]
+One can add extra cooking recipes for them here: (LINK)[https://github.com/bafomdad/uniquecrops/wiki/CraftTweaker-Integration#mass-heater-recipe]
 ***
 
 ### Exedo
@@ -21,7 +21,7 @@ A supercrop plant that hungers for nothing but non-player entities. Entities det
 
 An enchanter block that can enchant items using Crop Power and surrounding Hexis crops. Items can be inserted into the block via rightclick. Recipes for them can be found via JEI, by rightclicking the vanilla Enchantment Table in the items list. To start an enchantment, ensure that the Hexis crops are grown to the requirements, that one has a Wildwood Staff in hand and an enchantable item in the offhand. When the enchantment starts, the player must remain nearby for it to finish and the item to be enchanted successfully.
 
-One can add/remove enchanting recipes for the block here: (LINK)[https://github.com/bafomdad/uniquecrops/wiki/CraftTweaker-Integration/_edit#enchanter-recipe]
+One can add/remove enchanting recipes for the block here: (LINK)[https://github.com/bafomdad/uniquecrops/wiki/CraftTweaker-Integration#enchanter-recipe]
 ***
 
 ### Itero
