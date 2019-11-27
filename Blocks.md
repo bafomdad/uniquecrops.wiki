@@ -66,6 +66,11 @@ A curious mirror. One that shows the world and everything in it, except the play
 Every dabbling vampire needs a goblet to drink their blood from, and this goblet is no different. Either clicking or throwing a (tagged) Vampiric Ointment at the cup will fill it up with blood.
 ***
 
+### Invisibilia Glass
+
+Works the same as the [Invisibilia](https://github.com/bafomdad/uniquecrops/wiki/Crops#invisibilia) crops deal. You can't see or collide with them without wearing the 3D glasses. Mobs can still collide with them.
+***
+
 ### Dried Thatch
 
 Cosmetic, dried out version of Minecraft's hay blocks.
