@@ -173,7 +173,7 @@ A drop from the Succo crops. Rightclicking any non-player and non-boss mob with 
 
 ### Orb of Good Harvest
 
-A item booster that is intended for use with the (Wildwood Staff)[https://github.com/bafomdad/uniquecrops/wiki/Items/_edit#wildwood-staff]. Put this item in the offhand along with the staff to boost its search range.
+A item booster that is intended for use with the [Wildwood Staff](https://github.com/bafomdad/uniquecrops/wiki/Items#wildwood-staff). Put this item in the offhand along with the staff to boost its search range.
 ***
 
 ### Flint Ankh
@@ -314,4 +314,4 @@ A brush with the power to change the biome a block is clicked on to the biome sa
 
 ### Wildwood Staff
 
-Crafted using the drops of Feroxia crops, this staff grants the user access to the mystical properties of _Crop Power_. The staff passively fills up its own meter by stealing the crop growth power of vanilla crops like wheat growing near to the player. The range they can detect crops growing around them is fairly limited, so use a item like the (Orb of Good Harvest)[https://github.com/bafomdad/uniquecrops/wiki/Items/_edit#orb-of-good-harvest] to boost the yield. Upon crafting or obtaining this staff for the first time, you will get a book with information on the multiblocks provided by the mod.
+Crafted using the drops of Feroxia crops, this staff grants the user access to the mystical properties of _Crop Power_. The staff passively fills up its own meter by stealing the crop growth power of vanilla crops like wheat growing near to the player. The range they can detect crops growing around them is fairly limited, so use a item like the [Orb of Good Harvest](https://github.com/bafomdad/uniquecrops/wiki/Items#orb-of-good-harvest) to boost the yield. Upon crafting or obtaining this staff for the first time, you will get a book with information on the multiblocks provided by the mod.
