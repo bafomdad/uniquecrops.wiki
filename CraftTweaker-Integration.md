@@ -59,7 +59,7 @@ Adding this example recipe will give the crop a chance of dropping diamond inste
 
 Introduced in version 0.1.93 on Minecraft 1.12.2
 
-Adding a recipe to the (Cocito)[https://github.com/bafomdad/uniquecrops/wiki/_new#cocito] supercrop will make the recipe take priority over vanilla furnace recipes, cooking any item found in the recipe input into their "smelted" variant.
+Adding a recipe to the [Cocito](https://github.com/bafomdad/uniquecrops/wiki/Super-Crops#cocito) supercrop will make the recipe take priority over vanilla furnace recipes, cooking any item found in the recipe input into their "smelted" variant.
 
 Syntax to add a recipe: `mods.uniquecrops.MassHeaterRecipe.addRecipe(IItemStack output, IItemStack input);`
 ***
@@ -68,7 +68,7 @@ Syntax to add a recipe: `mods.uniquecrops.MassHeaterRecipe.addRecipe(IItemStack 
 
 Introduced in version 0.1.93 on Minecraft 1.12.2
 
-To add an enchantment recipe to the (Fascino)[https://github.com/bafomdad/uniquecrops/wiki/_new#fascino] supercrop, one must have the resource location id of the enchantment, followed by the Crop Power cost, and then a list of ingredients. The enchanter can hold up to 5 items, so a maximum list of 5 ingredient inputs is allowed.
+To add an enchantment recipe to the [Fascino](https://github.com/bafomdad/uniquecrops/wiki/Super-Crops#fascino) supercrop, one must have the resource location id of the enchantment, followed by the Crop Power cost, and then a list of ingredients. The enchanter can hold up to 5 items, so a maximum list of 5 ingredient inputs is allowed.
 
 Syntax to add a recipe: `mods.uniquecrops.Enchantment.addRecipe((String enchantmentLocation, int cost, IIngredient... inputs);`
 
