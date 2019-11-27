@@ -1,6 +1,64 @@
-# Items
+# Overview
 
 Essentially the bulk of items that appear in the mod, other than the Emblems, which has a separate entry.
+***
+# Table of Contents:
+* [Guide to Unique Crops](https://github.com/bafomdad/uniquecrops/wiki/Items#guide-to-unique-crops)
+* [Guide to Unique Multiblocks](https://github.com/bafomdad/uniquecrops/wiki/Items#guide-to-unique-multiblocks)
+* [Discount Book](https://github.com/bafomdad/uniquecrops/wiki/Items#discount-book)
+* [Cinder Leaf](https://github.com/bafomdad/uniquecrops/wiki/Items#cinder-leaf)
+* [Time Dust](https://github.com/bafomdad/uniquecrops/wiki/Items#time-dust)
+* [Enderlily Twine](https://github.com/bafomdad/uniquecrops/wiki/Items#enderlily-twine)
+* [Goldenrods](https://github.com/bafomdad/uniquecrops/wiki/Items#golden-rods)
+* [Precision Nugget](https://github.com/bafomdad/uniquecrops/wiki/Items#precision-nugget)
+* [Precision Gem](https://github.com/bafomdad/uniquecrops/wiki/Items#precision-gem)
+* [Essence of Savagery](https://github.com/bafomdad/uniquecrops/wiki/Items#essence-of-savagery)
+* [Time Meal](https://github.com/bafomdad/uniquecrops/wiki/Items#time-meal)
+* [Potion of Reversing Effects](https://github.com/bafomdad/uniquecrops/wiki/Items#potion-of-reversing-effects)
+* [Invisibilia Twine](https://github.com/bafomdad/uniquecrops/wiki/Items#invisibilia-twine)
+* [Invisibilia Feather](https://github.com/bafomdad/uniquecrops/wiki/Items#invisibilia-feather)
+* [Glass Slipper](https://github.com/bafomdad/uniquecrops/wiki/Items#glass-slipper)
+* [Weeping Tear](https://github.com/bafomdad/uniquecrops/wiki/Items#weeping-tear)
+* [Weeping Eye](https://github.com/bafomdad/uniquecrops/wiki/Items#weeping-eye)
+* [Millennium Eye](https://github.com/bafomdad/uniquecrops/wiki/Items#millennium-eye)
+* [Upgrade Book](https://github.com/bafomdad/uniquecrops/wiki/Items#upgrade-book)
+* [Egg Upgrade](https://github.com/bafomdad/uniquecrops/wiki/Items#egg-upgrade)
+* [Easy Badge](https://github.com/bafomdad/uniquecrops/wiki/Items#easy-badge)
+* [Dog Residue](https://github.com/bafomdad/uniquecrops/wiki/Items#dog-residue)
+* [Abstract Residue](https://github.com/bafomdad/uniquecrops/wiki/Items#abstract-residue)
+* [Legal Stuff](https://github.com/bafomdad/uniquecrops/wiki/Items#legal-stuff)
+* [EULA Book](https://github.com/bafomdad/uniquecrops/wiki/Items#eula-book)
+* [Pixel Debris](https://github.com/bafomdad/uniquecrops/wiki/Items#pixel-debris)
+* [Blue Dye](https://github.com/bafomdad/uniquecrops/wiki/Items#blue-dye)
+* [Escape Rope](https://github.com/bafomdad/uniquecrops/wiki/Items#escape-rope)
+* [Detcord](https://github.com/bafomdad/uniquecrops/wiki/Items#detcord)
+* [Battery Bean](https://github.com/bafomdad/uniquecrops/wiki/Items#battery-bean)
+* [Steel Donut](https://github.com/bafomdad/uniquecrops/wiki/Items#steel-donut)
+* [Vampiric Ointment](https://github.com/bafomdad/uniquecrops/wiki/Items#vampiric-ointment)
+* [Orb of Good Harvest](https://github.com/bafomdad/uniquecrops/wiki/Items#orb-of-good-harvest)
+* [Flint Ankh](https://github.com/bafomdad/uniquecrops/wiki/Items#flint-ankh)
+* [Cubey Thingy](https://github.com/bafomdad/uniquecrops/wiki/Items#cubey-thingy)
+* [Rubik's Cube](https://github.com/bafomdad/uniquecrops/wiki/Items#rubiks-cube)
+* [Useless Lump](https://github.com/bafomdad/uniquecrops/wiki/Items#useless-lump)
+* [Large Plum](https://github.com/bafomdad/uniquecrops/wiki/Items#large-plum)
+* [Chicken Teriyaki Bowl](https://github.com/bafomdad/uniquecrops/wiki/Items#chicken-teriyaki-bowl)
+* [Heart of Steve](https://github.com/bafomdad/uniquecrops/wiki/Items#heart-of-steve)
+* [Golden Bread](https://github.com/bafomdad/uniquecrops/wiki/Items#golden-bread)
+* [Diet Pills](https://github.com/bafomdad/uniquecrops/wiki/Items#diet-pills)
+* [Waffle](https://github.com/bafomdad/uniquecrops/wiki/Items#waffle)
+* [Precision Tools](https://github.com/bafomdad/uniquecrops/wiki/Items#precision-tools-and-sword)
+* [3D Glasses](https://github.com/bafomdad/uniquecrops/wiki/Items#3d-glasses)
+* [Comfy Poncho](https://github.com/bafomdad/uniquecrops/wiki/Items#comfy-poncho)
+* [Glass Slippers](https://github.com/bafomdad/uniquecrops/wiki/Items#glass-slippers)
+* [Pixel Glasses](https://github.com/bafomdad/uniquecrops/wiki/Items#pixel-glasses)
+* [Ender Snooker](https://github.com/bafomdad/uniquecrops/wiki/Items#ender-snooker)
+* [Hand Mirror](https://github.com/bafomdad/uniquecrops/wiki/Items#hand-mirror)
+* [Bat Staff](https://github.com/bafomdad/uniquecrops/wiki/Items#bat-staff)
+* [Cactus Armor](https://github.com/bafomdad/uniquecrops/wiki/Items#cactus-armor)
+* [Thunder Pants](https://github.com/bafomdad/uniquecrops/wiki/Items#thunder-pants)
+* [Impact Shield](https://github.com/bafomdad/uniquecrops/wiki/Items#impact-shield)
+* [Pixelsius Brush](https://github.com/bafomdad/uniquecrops/wiki/Items#pixelsius-brush)
+* [Wildwood Staff](https://github.com/bafomdad/uniquecrops/wiki/Items#wildwood-staff)
 
 ## Generic:
 
@@ -104,6 +162,7 @@ This book can be combined with other tools and gear in an anvil to refine them, 
 * All precision tools
 * Comfy Poncho
 * 3D Glasses
+* Pixel Glasses
 ***
 
 ### Egg Upgrade
@@ -189,11 +248,6 @@ Dropped by the [Itero](https://github.com/bafomdad/uniquecrops/wiki/Super-Crops#
 ### Rubik's Cube
 
 A magical cube with the power to teleport a player to a saved location. The rubik's cube can save up to six different locations. Shift-rightclicking the top side of a block will save the location to the cube's current side. One can open up the GUI to see the current side by rightclicking with the item. The sides can be rotated up or down, and be spun around from left to right using the WASD keys. Clicking on the side of the cube in the GUI will teleport the player to the location, if it is saved in that color. A (default) cooldown of 3 minutes will occur after a successful teleportation.
-***
-
-### Bunch of Diamonds
-
-Just a bunch of diamonds.
 ***
 
 ### Useless Lump
