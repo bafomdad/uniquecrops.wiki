@@ -181,6 +181,16 @@ A item booster that is intended for use with the (Wildwood Staff)[https://github
 An item that gives one a way to save items in their inventory on death. The Flint Ankh will save any items adjacent to it in the inventory in a 3x3 grid pattern, with the Ankh as the center. It will take damage each time the player dies with it in their inventory.
 ***
 
+### Cubey Thingy
+
+Dropped by the [Itero](https://github.com/bafomdad/uniquecrops/wiki/Super-Crops#itero) supercrop. Used to craft the Rubik's Cube.
+***
+
+### Rubik's Cube
+
+A magical cube with the power to teleport a player to a saved location. The rubik's cube can save up to six different locations. Shift-rightclicking the top side of a block will save the location to the cube's current side. One can open up the GUI to see the current side by rightclicking with the item. The sides can be rotated up or down, and be spun around from left to right using the WASD keys. Clicking on the side of the cube in the GUI will teleport the player to the location, if it is saved in that color. A (default) cooldown of 3 minutes will occur after a successful teleportation.
+***
+
 ### Bunch of Diamonds
 
 Just a bunch of diamonds.
@@ -295,6 +305,11 @@ A pair of thundering pants. If one shuffles around on carpet while wearing them,
 ### Impact Shield
 
 Absorbs damage when blocking with it. It stores up the damage energy inside of it, then when the shield's "durability" runs out on the last hit, the shield creates an explosion that is harmless to the shield holder and the blocks around them. The durability will be reset, but it will have a cooldown before one can block with it again.
+***
+
+### Pixelsius Brush
+
+A brush with the power to change the biome a block is clicked on to the biome saved in the brush. To set a biome for the brush, one must put it inside a [Weatherflesia](https://github.com/bafomdad/uniquecrops/wiki/Super-Crops#weatherflesia) supercrop. The supercrop will set the biome on the brush to the one it is currently planted in.
 ***
 
 ### Wildwood Staff
