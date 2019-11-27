@@ -23,7 +23,7 @@ Example script:
 `mods.uniquecrops.SeedCrafting.removeRecipe(<uniquecrops:seedcollis>);`
 
 The recipe removal script will simply just remove any currently existing seed crafting recipes. In this instance, it will make crafting the Collis seeds impossible to craft with the artisia plants.
-
+***
 
 ## Hourglass Conversion Recipe
 
@@ -38,6 +38,7 @@ Example script:
 `mods.uniquecrops.HourglassConversion.addRecipe(<uniquecrops:ruinedbricks>, <minecraft:stonebrick>);`
 
 This recipe will convert any nearby stone bricks into the mod's own ruined bricks variant.
+***
 
 ## Cobblonia Drops Recipe
 
@@ -52,3 +53,23 @@ Example script:
 `mods.uniquecrops.CobbloniaDrops.addDrops(<minecraft:diamond>, 10.0);`
 
 Adding this example recipe will give the crop a chance of dropping diamond instead of cobble. At its current weight in the loot table, that is a 10% chance.
+***
+
+## Mass Heater Recipe
+
+Introduced in version 0.1.93 on Minecraft 1.12.2
+
+Adding a recipe to the (Cocito)[https://github.com/bafomdad/uniquecrops/wiki/_new#cocito] supercrop will make the recipe take priority over vanilla furnace recipes, cooking any item found in the recipe input into their "smelted" variant.
+
+Syntax to add a recipe: `mods.uniquecrops.MassHeaterRecipe.addRecipe(IItemStack output, IItemStack input);`
+***
+
+## Enchanter Recipe
+
+Introduced in version 0.1.93 on Minecraft 1.12.2
+
+To add an enchantment recipe to the (Fascino)[https://github.com/bafomdad/uniquecrops/wiki/_new#fascino] supercrop, one must have the resource location id of the enchantment, followed by the Crop Power cost, and then a list of ingredients. The enchanter can hold up to 5 items, so a maximum list of 5 ingredient inputs is allowed.
+
+Syntax to add a recipe: `mods.uniquecrops.Enchantment.addRecipe((String enchantmentLocation, int cost, IIngredient... inputs);`
+
+Syntax to remove a recipe: `mods.uniquecrops.Enchantment.removeEnchantmentRecipe(String enchantmentLocation);`
