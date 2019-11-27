@@ -25,3 +25,10 @@ One can add/remove enchanting recipes for the block here: [LINK](https://github.
 ***
 
 ### Itero
+
+A supercrop that when rightclicked on, will output a random sequence on pressure plates surrounding it for you to follow. Get the order wrong and the supercrop will go back one stage. Get it right and it will advance a stage. The "demo" mode it will output when rightclicked on can be done as many times as you like, as long as you have not pressed any of the plates afterwards.
+***
+
+### Weatherflesia
+
+A rafflesia-like supercrop that holds information about the biome it's planted in. Rightclicking the center with a pixelsius brush will collect that information into it. How much information per random tick will depend on how long the plant has stayed since it was formed.
