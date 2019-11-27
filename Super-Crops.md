@@ -31,4 +31,4 @@ A supercrop that when rightclicked on, will output a random sequence on pressure
 
 ### Weatherflesia
 
-A rafflesia-like supercrop that holds information about the biome it's planted in. Rightclicking the center with a pixelsius brush will collect that information into it. How much information per random tick will depend on how long the plant has stayed since it was formed.
+A rafflesia-like supercrop that holds information about the biome it's planted in. Rightclicking the center with a [Pixelsius brush](https://github.com/bafomdad/uniquecrops/wiki/Items#pixelsius-brush) will collect that information into it. How much information per random tick will depend on how long the plant has stayed since it was formed.
