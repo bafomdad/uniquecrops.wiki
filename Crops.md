@@ -36,6 +36,7 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 * [Donut Steel](https://github.com/bafomdad/uniquecrops/wiki/Crops#donut-steel)
 * [Instabilis](https://github.com/bafomdad/uniquecrops/wiki/Crops#instabilis)
 * [Succo](https://github.com/bafomdad/uniquecrops/wiki/Crops#succo)
+* [Magnes](https://github.com/bafomdad/uniquecrops/wiki/Crops#magnes)
 * [Feroxia](https://github.com/bafomdad/uniquecrops/wiki/Crops#feroxia)
 ***
 
@@ -152,6 +153,9 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 ***
 ### Succo
 **Book Text:** These crops suck, but that doesn't mean they are useless. By setting up a mirror that faces a farmland plot, one can plant/harvest vampire crops by clicking on the mirror. They will only reveal themselves through the mirror's reflection, and will only grow during a new moon.
+***
+### Magnes
+**Book Text:** They are crops with a magnetic personality. In fact, they are so magnetic, they can be attracted to one another. Growing two crops of opposing polarities at a distance more than one block apart will make them move towards each other. The farther apart they are, the more likely they will drop their item. One can use a blue or red dye to change their respective polarity.
 ***
 ### Feroxia
 **Book Text:** Much like breaking in wild horses, these savage plants all have different ways of being grown. Once planted or harvested manually, this book will keep a record of their current demands for each stage of crop growth on the next page. These crops seem to be locked to the players who planted them, so one may have to be ingame in order for them to grow. Additionally, the steps will be different once a fully grown crop is harvested.
