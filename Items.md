@@ -366,6 +366,16 @@ Absorbs damage when blocking with it. It stores up the damage energy inside of i
 A brush with the power to change the biome a block is clicked on to the biome saved in the brush. To set a biome for the brush, one must put it inside a [Weatherflesia](https://github.com/bafomdad/uniquecrops/wiki/Super-Crops#weatherflesia) supercrop. The supercrop will set the biome on the brush to the one it is currently planted in.
 ***
 
+### Seven-League Boots
+
+Boots that are speedy. Sprinting will give a brief burst of speed. The strength of the speed boost depends on upgrade level. These boots will also enable the wearer the ability to step up full blocks and jump a little higher.
+***
+
+### Item Magnet
+
+Pulls in nearby items. The higher the upgrade level, the bigger the range.
+***
+
 ### Wildwood Staff
 
 Crafted using the drops of Feroxia crops, this staff grants the user access to the mystical properties of _Crop Power_. The staff, _when held in the player's main hand_, passively fills up its own meter by stealing the crop growth power of vanilla crops like wheat growing near to the player. The range they can detect crops growing around them is fairly limited, so use a item like the [Orb of Good Harvest](https://github.com/bafomdad/uniquecrops/wiki/Items#orb-of-good-harvest) to boost the yield. Upon crafting or obtaining this staff for the first time, you will get a book with information on the multiblocks provided by the mod.
