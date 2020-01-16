@@ -5,6 +5,11 @@ Super crops are considerably late game plants, that are not grown, but rather as
 To assemble one, place the blocks in the world as pointed out by the recipe layout in the book, then rightclick the center with your Wildwood Staff.
 ***
 
+### Crafty Plant
+
+Grow all of the Artisia crops as arranged in the recipe window to the fully grown stage. Once the multiblock is formed, give it some time to grow a crafting table. This part will then provide you with the GUI version of crafting your unique seeds. Placing a wildwood staff in the appropriate slot will let the recipe eat up crop power instead of the crafting ingredients instead.
+***
+
 ### Cocito
 
 A furnace-like plant that will heat up the air around it, not enough to harm players, but enough to cook nearby dropped items. Items dropped near to it that can be smelted in a regular vanilla furnace will begin to cook, as indicated by the progress percentage above them. Items cooked to 100% will turn into their cooked variants, while uncookable items will turn into Useless Lumps. Recipes for the custom cookable items can be found via JEI
@@ -27,6 +32,11 @@ One can add/remove enchanting recipes for the block here: [LINK](https://github.
 ### Itero
 
 A supercrop that when rightclicked on, will output a random sequence on pressure plates surrounding it for you to follow. Get the order wrong and the supercrop will go back one stage. Get it right and it will advance a stage. The "demo" mode it will output when rightclicked on can be done as many times as you like, as long as you have not pressed any of the plates afterwards.
+***
+
+### Lignator
+
+A kind of early-game solution to automatically cutting down trees. Create one in the center of a tree farm, and they will periodically grow a block higher, as high as the highest tree block it can find, cutting it down and any nearby logs. When it cannot find any more, the growth is reset. Caution should be taken in cultivating more than one Lignator, as they can chop down other Lignators.
 ***
 
 ### Weatherflesia
