@@ -39,6 +39,8 @@ Essentially the bulk of items that appear in the mod, other than the Emblems, wh
 * [Flint Ankh](https://github.com/bafomdad/uniquecrops/wiki/Items#flint-ankh)
 * [Cubey Thingy](https://github.com/bafomdad/uniquecrops/wiki/Items#cubey-thingy)
 * [Rubik's Cube](https://github.com/bafomdad/uniquecrops/wiki/Items#rubiks-cube)
+* [Ferromagnetic Iron]
+* [Impregnated Leather]
 * [Useless Lump](https://github.com/bafomdad/uniquecrops/wiki/Items#useless-lump)
 * [Large Plum](https://github.com/bafomdad/uniquecrops/wiki/Items#large-plum)
 * [Chicken Teriyaki Bowl](https://github.com/bafomdad/uniquecrops/wiki/Items#chicken-teriyaki-bowl)
@@ -58,6 +60,8 @@ Essentially the bulk of items that appear in the mod, other than the Emblems, wh
 * [Thunder Pants](https://github.com/bafomdad/uniquecrops/wiki/Items#thunder-pants)
 * [Impact Shield](https://github.com/bafomdad/uniquecrops/wiki/Items#impact-shield)
 * [Pixelsius Brush](https://github.com/bafomdad/uniquecrops/wiki/Items#pixelsius-brush)
+* [Seven-League Boots](https://github.com/bafomdad/uniquecrops/wiki/Items#seven-league-boots)
+* [Item Magnet](https://github.com/bafomdad/uniquecrops/wiki/Items#item-magnet)
 * [Wildwood Staff](https://github.com/bafomdad/uniquecrops/wiki/Items#wildwood-staff)
 
 ## Generic:
@@ -248,6 +252,16 @@ Dropped by the [Itero](https://github.com/bafomdad/uniquecrops/wiki/Super-Crops#
 ### Rubik's Cube
 
 A magical cube with the power to teleport a player to a saved location. The rubik's cube can save up to six different locations. Shift-rightclicking the top side of a block will save the location to the cube's current side. One can open up the GUI to see the current side by rightclicking with the item. The sides can be rotated up or down, and be spun around from left to right using the WASD keys. Clicking on the side of the cube in the GUI will teleport the player to the location, if it is saved in that color. A (default) cooldown of 3 minutes will occur after a successful teleportation.
+***
+
+### Ferromagnetic Iron
+
+Dropped from the [Magnes](https://github.com/bafomdad/uniquecrops/wiki/Crops#magnes) crop. Used to craft the Item Magnet.
+***
+
+### Impregnated Leather
+
+There are two versions of this leather: The craftable kind, and the charged kind. To get the charged kind, one can simply hang around a plot of ungrown crops with the item in hand to charge it up. Once fully charged, the leather will take on that glowy sheen. The charged kind can then be used as one of the ingredients to craft the Seven-League Boots.
 ***
 
 ### Useless Lump
