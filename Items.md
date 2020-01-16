@@ -39,8 +39,8 @@ Essentially the bulk of items that appear in the mod, other than the Emblems, wh
 * [Flint Ankh](https://github.com/bafomdad/uniquecrops/wiki/Items#flint-ankh)
 * [Cubey Thingy](https://github.com/bafomdad/uniquecrops/wiki/Items#cubey-thingy)
 * [Rubik's Cube](https://github.com/bafomdad/uniquecrops/wiki/Items#rubiks-cube)
-* [Ferromagnetic Iron]
-* [Impregnated Leather]
+* [Ferromagnetic Iron](https://github.com/bafomdad/uniquecrops/wiki/Items#ferromagnetic-iron)
+* [Impregnated Leather](https://github.com/bafomdad/uniquecrops/wiki/Items#impregnated-leather)
 * [Useless Lump](https://github.com/bafomdad/uniquecrops/wiki/Items#useless-lump)
 * [Large Plum](https://github.com/bafomdad/uniquecrops/wiki/Items#large-plum)
 * [Chicken Teriyaki Bowl](https://github.com/bafomdad/uniquecrops/wiki/Items#chicken-teriyaki-bowl)
@@ -261,7 +261,7 @@ Dropped from the [Magnes](https://github.com/bafomdad/uniquecrops/wiki/Crops#mag
 
 ### Impregnated Leather
 
-There are two versions of this leather: The craftable kind, and the charged kind. To get the charged kind, one can simply hang around a plot of ungrown crops with the item in hand to charge it up. Once fully charged, the leather will take on that glowy sheen. The charged kind can then be used as one of the ingredients to craft the Seven-League Boots.
+There are two versions of this leather: The craftable kind, and the charged kind. To get the charged kind, one can simply hang around a plot of ungrown crops with the item in hand to charge it up. Once fully charged, the leather will take on that glowy sheen. The charged kind can then be used as one of the ingredients to craft the [Seven-League Boots](https://github.com/bafomdad/uniquecrops/wiki/Items#seven-league-boots).
 ***
 
 ### Useless Lump
