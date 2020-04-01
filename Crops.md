@@ -50,7 +50,7 @@ The crops are your standard vanilla-like crops: You can plant them on farmland, 
 **Book Text:** These bright sparkers are quite precise! So precise, that there is only a small window where they can be successfully harvested to drop anything useful. Take cues from the growth visuals.
 ***
 ### Scientia / Knowledge
-**Book Text:** Their thirst for knowledge knows no bounds, these crops will search for nearby bookshelves around them in a small radius, then look into any chest inventory above them for written books to eat letters from. It's good to note that they don't seem to like book copies, and won't eat from the same book twice.
+**Book Text:** Their thirst for knowledge knows no bounds, these crops will search for nearby bookshelves around them in a small radius, then look into any chest inventory above the bookshelves for written books to eat letters from. It's good to note that they don't seem to like book copies, and won't eat from the same book twice.
 
 **Tips:** By using Bibliocraft's printing press, one can easily produce a number of books valid for helping the crop grow.
 
