@@ -76,11 +76,6 @@ Works the same as the [Invisibilia](https://github.com/bafomdad/uniquecrops/wiki
 Cosmetic, dried out version of Minecraft's hay blocks.
 ***
 
-### Normie Crate
-
-A way to store up all these excess Normie Seeds.
-***
-
 ### Bucket on a Rope
 
 This crude block adds a way for one to simply retrieve whatever fluid that the block has a clear line of sight of directly below it by rightclicking on it with a bucket.
