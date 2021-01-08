@@ -38,6 +38,14 @@ Example script:
 `mods.uniquecrops.HourglassConversion.addRecipe(<uniquecrops:ruinedbricks>, <minecraft:stonebrick>);`
 
 This recipe will convert any nearby stone bricks into the mod's own ruined bricks variant.
+
+Syntax to remove a recipe:
+`mods.uniquecrops.HourglassConversion.removeRecipe(IBlock output);`
+
+Example script:
+`mods.uniquecrops.HourglassConversion.removeRecipe(<uniquecrops:oldgrass>);`
+
+This recipe will stop the Hourglass from converting any nearby grass blocks to the old grass version.
 ***
 
 ## Cobblonia Drops Recipe
