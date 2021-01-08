@@ -42,6 +42,7 @@ Essentially the bulk of items that appear in the mod, other than the Emblems, wh
 * [Ferromagnetic Iron](https://github.com/bafomdad/uniquecrops/wiki/Items#ferromagnetic-iron)
 * [Impregnated Leather](https://github.com/bafomdad/uniquecrops/wiki/Items#impregnated-leather)
 * [Spirit Bait](https://github.com/bafomdad/uniquecrops/wiki/Items#spirit-bait)
+* [Dyed Bonemeal](https://github.com/bafomdad/uniquecrops/wiki/Items#dyed-bonemeal)
 * [Useless Lump](https://github.com/bafomdad/uniquecrops/wiki/Items#useless-lump)
 * [Large Plum](https://github.com/bafomdad/uniquecrops/wiki/Items#large-plum)
 * [Chicken Teriyaki Bowl](https://github.com/bafomdad/uniquecrops/wiki/Items#chicken-teriyaki-bowl)
@@ -49,6 +50,8 @@ Essentially the bulk of items that appear in the mod, other than the Emblems, wh
 * [Golden Bread](https://github.com/bafomdad/uniquecrops/wiki/Items#golden-bread)
 * [Diet Pills](https://github.com/bafomdad/uniquecrops/wiki/Items#diet-pills)
 * [Waffle](https://github.com/bafomdad/uniquecrops/wiki/Items#waffle)
+* [Eggnog](https://github.com/bafomdad/uniquecrops/wiki/Items#eggnog)
+* [Yogurt](https://github.com/bafomdad/uniquecrops/wiki/Items#yogurt)
 * [Precision Tools](https://github.com/bafomdad/uniquecrops/wiki/Items#precision-tools-and-sword)
 * [3D Glasses](https://github.com/bafomdad/uniquecrops/wiki/Items#3d-glasses)
 * [Comfy Poncho](https://github.com/bafomdad/uniquecrops/wiki/Items#comfy-poncho)
@@ -270,6 +273,10 @@ There are two versions of this leather: The craftable kind, and the charged kind
 Right-clicking a Harvest Trap with this item slightly increases their chance of attracting a harvest spirit to the block.
 ***
 
+### Dyed Bonemeal
+
+Dyed variants of the regular bonemeal kind. Depending on the color of the dye, it may grow flowers of that color around on the grass blocks.
+
 ### Useless Lump
 
 Totally useless. ![](https://i.imgur.com/28Yc1ot.png)
@@ -306,6 +313,14 @@ Consuming this "food" restores nothing in hunger and saturation. In fact, it see
 
 Dropped from Wafflonia crops. Fairly sure this is a part of anyone's balanced breakfast diets.
 ***
+
+### Eggnog
+
+A very seasonal and filling drink.
+
+### Yogurt
+
+A bowl of yogurt. No, there is no need to ask why the in-game name looks weird.
 
 ## Tools and Gears:
 
