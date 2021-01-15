@@ -53,10 +53,12 @@ Will add armor toughness for each piece of armor you wear that are above leather
 ### The Pacifist's Emblem
 
 Reduces all damage you give and take to 0. May not extend to environmental damage..
+***
 
 ### Blacksmith's Emblem
 
 Any work done on an anvil will not damage the anvil.
+***
 
 ### Thrower's Emblem
 
