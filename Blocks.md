@@ -11,6 +11,9 @@ The ancient blocks are variants of existing vanilla blocks, but with the old tex
 * Ancient Cobblestone
 * Ancient Mossy Cobblestone
 * Ancient Brick
+* Ancient Diamond Block
+* Ancient Gold Block
+* Ancient Iron Block
 ***
 
 ### Hourglass of Nostalgia
