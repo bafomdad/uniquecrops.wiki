@@ -317,10 +317,12 @@ Dropped from Wafflonia crops. Fairly sure this is a part of anyone's balanced br
 ### Eggnog
 
 A very seasonal and filling drink.
+***
 
 ### Yogurt
 
 A bowl of yogurt. No, there is no need to ask why the in-game name looks weird.
+***
 
 ## Tools and Gears:
 
