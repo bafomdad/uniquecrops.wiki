@@ -1,4 +1,4 @@
-# CraftTweaker Support
+# CraftTweaker Support (Minecraft 1.12.2 version)
 
 Example script overview file: [LINK](https://gist.github.com/bafomdad/ac25408a6ab121b5782c9a8babe2df0f)
 
