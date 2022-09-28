@@ -21,6 +21,11 @@ The ancient blocks are variants of existing vanilla blocks, but with the old tex
 If this block is left on the ground as an item (they don't despawn) or placed and powered with a redstone signal, they will then slowly transform the blocks around them to their ancient block variants. See above list for what you can possibly transform.
 ***
 
+### Dreamcatcher
+
+Placing this above the head part of a bed will make any players who have set their spawn point to that bed not suffer the effects of phantom spawning.
+***
+
 ### Totem of Sneaky Mobs
 
 When placed, it will then randomly grant invisibility to all mobs near to the totem. Once the potion effect is applied, it will keep applying the effect as long as the mobs are near the totem.
