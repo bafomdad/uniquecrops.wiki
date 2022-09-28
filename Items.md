@@ -132,6 +132,16 @@ Used to make Merlinia crops grow properly. Also can reverse crop growth on a few
 Brewed using Time Dust as one of the ingredients. When ingested, they will replace any active potion effects on one with their opposites, EG: Night Vision becomes Blindness, Speed becomes Slowness, Strength becomes Weakness, and vice-versa. Also has a splashable potion variant.
 ***
 
+### Potion of Ignorance
+
+Makes mobs around you ignore you for the duration of this potion effect.
+***
+
+### Gross Drink
+
+Drink this and your transformation into a zombie villager starts. Potion effect cannot be removed by either milk or the Golden Scarab Emblem.
+***
+
 ### Invisibilia Twine
 
 Dropped from Invisibilia crops. Used alongside enderlily twine to craft Escape Ropes. Also used to craft Invisibilia Feathers.
@@ -381,6 +391,11 @@ By keeping one in your offhand, you will be able to automatically deflect the gu
 ### Bat Staff
 
 A nuisance removal tool that removes any bats in a large radius around you. This has the effect of not making them drop anything on removal, so this is only very useful if you believe bats do not drop anything useful.
+***
+
+### Phantom Staff
+
+A "sidegrade" to the bat staff. Does the same thing the bat staff does, except for phantoms.
 ***
 
 ### Cactus Armor
